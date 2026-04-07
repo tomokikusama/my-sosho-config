@@ -107,7 +107,12 @@ keymap {
         >;
     };
     scroll {
-        status = "reserved";
+        bindings = <
+            &trans &trans &trans &trans &trans &trans      &trans       &trans     &trans     &trans &trans &trans
+            &trans &trans &trans &trans &trans &trans      &kp C_AC_BACK &mkp LCLK  &mkp RCLK  &trans &trans &trans
+            &trans &trans &trans &trans &trans &trans      &trans       &trans     &trans     &trans &trans &trans
+            &trans &trans               &trans &trans      &trans       &trans                         &trans &trans
+        >;
     };
 
     extra2 {
